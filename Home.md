@@ -3,6 +3,7 @@
 Place where documentation will be slowly moved
 
 #### Documentation index
-* [Custom Action examples and explanations](../blob/master/docs/actions.md)
+
+* [[Custom Action examples and explanations|Custom-Action-Examples-and-Explanations]]
 * [Menu file specification](../blob/master/docs/menu-file.md)
 * [scc-daemon protocol specification](../blob/master/docs/protocol.md)
