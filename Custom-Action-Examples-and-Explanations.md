@@ -2,7 +2,6 @@
 - [Custom Action page](#examples1)
 - [List of all known actions](#actions)
 - [Macros and operators](#macros)
-- [Profile file examples](#examples2)
 
 # <a name="examples1"></a>Custom Action page examples
 
@@ -413,34 +412,3 @@ Turbo / rapid fire mode. Repeats macro (or even single action) until physical bu
 #### <a name="cycle"></a> cycle(action1, action2...)
 Executes different action every time when button is pressed (action1 upon first press, action2 with second, etc.)
 Works only on buttons.
-
-
-# <a name="examples2"></a>Examples for profile file
-Emulate key presses based on stick position
-```
-"stick" : {
-	"X"		: { "action" : "pad(KEY_A, KEY_D)" },
-	"Y"		: { "action" : "key(KEY_W, KEY_S)" },
-```
-
-
-Emulate left/right stick movement with X and B buttons
-```
-"buttons" : {
-	"B"      : { "action" : "axis(ABS_X, 0, 32767)" },
-	"X"      : { "action" : "axis(ABS_X, 0, -32767)" },
-```
-
-Emulate dpad on left touchpad, but act only when dpad is pressed
-```
-"left_pad" : {
-	"action" : "click( dpad('hatup(ABS_HAT0Y)', 'hatdown(ABS_HAT0Y)', 'hatleft(ABS_HAT0X)', 'hatright(ABS_HAT0X)' ) )"
-}
-```
-
-Emulate button A when left trigger is half-pressed and button B when
-it is pressed fully
-```
-"triggers" : {
-	"LEFT"  : { "action" : "pad(BTN_A, BTN_B)" },
-```
