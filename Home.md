@@ -2,7 +2,10 @@
 
 Place where documentation will be slowly moved
 
-#### Documentation index
+#### Useful links and topics
+* [[Running SC-Controller and Steam (at once)|Running-SC-Controller-and-Steam]]
+
+#### Documentation
 
 * [[Custom Action examples and explanations|Custom-Action-Examples-and-Explanations]]
 * [Menu file specification](../blob/master/docs/menu-file.md)
