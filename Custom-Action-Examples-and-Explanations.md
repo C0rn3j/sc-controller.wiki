@@ -178,10 +178,15 @@ Presses button and leaves it pressed.
 Releases pressed button.
 
 
-#### <a name="tap"></a> tap(button)
-Presses button for a short while.
-If button is already pressed, releases it, taps it and presses it
-again in quick sequence.
+#### <a name="tap"></a> tap(button, number=1)
+Presses button for a short while, 'number' times.
+
+If 'number' is greater than 1 (when double-tap is performed), tapped button
+is kept press as long as physical button that started tap is pressed. For single
+tap, virtual button is released right away.
+
+If virtual button is already pressed before tapping, it is released first and
+restored after tap, resulting in sequence of "release - press - release - press"
 
 
 #### <a name="profile"></a> profile(name)
@@ -343,15 +348,17 @@ translates exact position on dpad to axis value.
 
 
 #### <a name="deadzone"></a> deadzone([mode,] lower, [upper, ] action)
-Enables deadzone on trigger, pad or stick. Mode can be one of
+Enables deadzone on trigger, pad or stick.
+Mode defaults to 'CUT' and can be one of:
 
- - CUT    - if value is out of deadzone range, output value is zero
- - ROUND  - for values bellow deadzone range, output value is zero. For values
+ - CUT     - if value is out of deadzone range, output value is zero
+ - ROUND   - for values bellow deadzone range, output value is zero. For values
 above range, output value is maximum allowed.
- - LINEAR - input value is scaled, so entire output range is covered by
+ - LINEAR  - input value is scaled, so entire output range is covered by
 range of deadzone.
-
-and defaults to 'CUT'
+ - MINIMUM - any non-zero input value is scaled so entire input range is mapped
+to range of deadzone. Zero on input is mapped to zero on output, so there is
+area over which output "jumps" when stick is tilted.
 
 
 #### <a name="smooth"></a> smooth([buffer=8, [multiplier=0.7, [filter=2, ]]] action)
