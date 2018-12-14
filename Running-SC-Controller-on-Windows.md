@@ -2,7 +2,7 @@ SC Controller on Windows is work-in-progress, so don't expect to have all (or ev
 
 - Wired and wireless Steam Controller (without Steam)
 - Mouse and keyboard emulation
-- Gamepad emulation - all windows application can see Steam controller as DS4 gamepad (give me few days for xbox pad :)
+- Gamepad emulation - on Windows 10, all windows application can see Steam controller as xinput-compatible gamepad. On Windows 7, DS4 gamepad is emulated instead.
 - Very basic on-screen menu to switch between "Desktop mode" and "Gamepad mode".
 
 #### Install ViGEM
