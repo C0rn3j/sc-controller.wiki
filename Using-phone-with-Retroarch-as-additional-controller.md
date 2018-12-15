@@ -18,7 +18,7 @@ To enable this option in SC Controller, go to Settings -> Controllers -> and che
 - Click RetroArch button on top
 - Enter _Quick Menu_, scroll down to _Options_
 - Enter IP address of machine you are connecting to. Leave default value (55400) for port
-    - You can use `/sbin/ipconfig` in terminal to determine your IP address
+    - You can use `/sbin/ifconfig` in terminal to determine your IP address
 - Leave menu and try pressing some buttons. You may need to exit RetroArch and start it again to apply configuration.
 
 ![Above text, in images](https://i.imgur.com/c6zIjZw.png)
