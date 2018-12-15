@@ -9,7 +9,7 @@ To enable this option in SC Controller, go to Settings -> Controllers -> and che
 ![Settings Dialog](https://i.imgur.com/OEPrGys.png)
 
 
-⚠️ You may want to disable _Enable Remote RetroPad protocol support_ when you are done playing, especially if you are using laptop.
+⚠️ You may want to disable _Enable Remote RetroPad protocol support_ when you are done playing, especially if you are often moving between public networks.
 
 ### Configuring RetroArch
 
