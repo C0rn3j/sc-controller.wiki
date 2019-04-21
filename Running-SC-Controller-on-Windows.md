@@ -19,7 +19,7 @@ Install [latest release of ViGEMBus](https://github.com/ViGEm/ViGEmBus/releases/
 
 #### Running without GUI
 
-There are two big parts of SC-Controller - daemon and GUI. Daemon is what does actual work while GUI runs it on background while giving you interface to click on. When something goes wrong, you may want to run daemon directly and see errors and messages it prints to console.
+There are two big parts of SC-Controller - daemon and GUI. Daemon is what does actual work, and GUI runs it on background, while giving you interface to click on. When something goes wrong, you may want to run daemon directly and see errors and messages it prints to console.
 
 - Make sure daemon is not already running - check for process named `scc-daemon.exe` in task manager. If it's there, end it.
 - Navigate to directory where SC-Controller is extracted and double-click `scc-daemon.exe`
