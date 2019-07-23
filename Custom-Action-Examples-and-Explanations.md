@@ -152,6 +152,11 @@ Can be used to map gyroscope to movement stick or to use controller as racing wh
 Resets gyroscope offsets so current orientation is treated as neutral.
 
 
+#### <a name="cemuhook"></a> cemuhook()
+When set to gyro, outputs gyroscope data in way compatibile with Cemu, Citra and
+other applications using CemuHookUDP motion provider protocol.
+
+
 #### <a name="tilt"></a> gyro(front_down, front_up, tilt_left, tilt_right)
 Maps tilting of gamepad into actions. When gamepad is tilt to one of for supported
 sides, assigned action is executed as if by button press and then "released" after
@@ -214,8 +219,23 @@ Restarts scc-daemon. Don't use unless you have good reason to.
 Sets brightness of controller led. 'Brightness' is percent in 0 to 100 range.
 
 
-#### <a name="osd"></a> osd([timeout=5], text)
-Displays text in OSD.
+#### <a name="osd"></a> osd([timeout=5, [size=3]], text)
+Displays message in OSD.
+
+'timeout' sets for how many seconds should message stay visible. Value of 0 has
+special meaning and leaves message displayed indefinitely, until profile is
+changed or [clearosd](#clearosd) action is used.
+
+'size' sets size of font on message. Only three options are supported right now,
+3 for "default size", 2 for "smalller" and 1 for "small".
+
+
+
+#### <a name="clearosd"></a> clearosd()
+Clears all windows from OSD layer. Cancels all menus, clears all messages,
+hides on screen keyboard.
+
+Does _not_ clear OSD windows created using command line tools.
 
 
 #### <a name="menu"></a> menu(menu [, confirm_button=A [, cancel_button=B [, show_with_release=False]]]])
@@ -286,11 +306,16 @@ Defines mode shifting. If physical buttonX is pressed, actionX is executed.
 Optional default action is executed if none from specified buttons is pressed.
 
 
-#### <a name="gestures"></a> gestures(gesture1, action1, [gesture2, action2... gestureN, actionN] )
-If set to left or right pad, enables gesture recognition. If GestureX is drawn, actionX is executed.
+#### <a name="gestures"></a> gestures([precision=0,] gesture1, action1, [gesture2, action2... gestureN, actionN] )
+If set to left or right pad, enables gesture recognition. If GestureX
+is drawn, actionX is executed.
 
-<a name="gesture_format"></a>Gestures are encoded in string and it may be good
-idea to use GUI to create them, but format is pretty simple:
+If 'precision' is set to 1.0, gesture has to be exact. Otherwise,
+gestures resembling input with given precision are compared and
+one that matches it most is used. At precision of 0.0, all gestures are considered.
+
+<a name="gesture_format"></a>Gestures are encoded in string and it's
+recommended to use GUI to record them. Nevertheless, format is simple:
 - Each stroke in one of four directions is stored as single character.
 - Characters are uppercase `U`, `D`, `L`, `R` for up, down, left, right
 - Default stroke length is 1/3 of pad size.
