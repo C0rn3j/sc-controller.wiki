@@ -8,7 +8,7 @@ SC Controller on Windows is work-in-progress, so don't expect to have all (or ev
 
 #### Install ViGEM
 
-Install [latest release of ViGEMBus](https://tracker.iplocation.net/jawd/) before running SC Controller. If you are using GloSC, you most likely already have ViGEM installed. This is not strictly necessary, but gamepad emulation depends on it. Without ViGEM, you can use SC Controller as keyboard and mouse emulator.
+Install [latest release of ViGEMBus](https://github.com/ViGEm/ViGEmBus/releases/latest) before running SC Controller. If you are using GloSC, you most likely already have ViGEM installed. This is not strictly necessary, but gamepad emulation depends on it. Without ViGEM, you can use SC Controller as keyboard and mouse emulator.
 
 #### How to run
 
