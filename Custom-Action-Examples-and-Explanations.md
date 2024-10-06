@@ -9,7 +9,7 @@
 - To do two or more things in sequence, type `action() ; action()`
 - Typing second action on new line is same thing as using `and`
 
-#### Press button repeadedly, rapid fire mode
+#### Press button repeatedly, rapid fire mode
 `repeat(button(BTN_A))` (see [repeat](#repeat), [button](#button))
 
 #### Press Alt+F4
@@ -32,11 +32,11 @@
 - For trigger, when trigger is pressed, but until it clicks, 'button2' is
   pressed. When trigger clicks 'button2' is released and replaced by 'button1'.
   If only 'button1' is set, trigger acts as big button.
-  
+
   Note that 'button2' is always optional.
 
 
-#### <a name="mouse"></a> mouse(axis)  
+#### <a name="mouse"></a> mouse(axis)
 
 - For stick, lets cursor or mouse wheel to be controlled by stick tilt.
 - For pad, acts as trackpad - sliding finger over pad moves the mouse.
@@ -123,13 +123,13 @@ Examples:
 
 Hold right mouse button while trigger is being pressed, press left button when
 trigger clicks. Right button is released only when trigger is fully released.
-```
+```python
 trigger(64, 255, button(BTN_RIGHT)) and trigger(255, button(BTN_LEFT))
 ```
 
 Control left virtual trigger while trigger is being pressed and press left button
 just before trigger clicks. If trigger clicks, press enter key and play feedback.
-```
+```python
 	trigger(64, 255, axis(ABS_Z))
 and
 	trigger(240, 254, button(BTN_LEFT))
@@ -327,7 +327,7 @@ recommended to use GUI to record them. Nevertheless, format is simple:
 #### <a name="doubleclick"></a> doubleclick(doubleclick_action [, normal_action [, timeout ]])
 Executes action if user double-clicks button.
 Optional normal_action parameter specifies action that is executed when user
-click button only once. Optional time arguments modifies maximum delay in 
+click button only once. Optional time arguments modifies maximum delay in
 doubleclick and in effect sets delay before normal action is executed.
 
 #### <a name="hold"></a> hold(hold_action [, normal_action [, timeout ]])
@@ -466,5 +466,3 @@ Turbo / rapid fire mode. Repeats macro (or even single action) until physical bu
 #### <a name="cycle"></a> cycle(action1, action2...)
 Executes different action every time when button is pressed (action1 upon first press, action2 with second, etc.)
 Works only on buttons.
-
-

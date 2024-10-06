@@ -1,9 +1,7 @@
-### SC-Controller Wiki
-
-Place where documentation will be slowly moved
+### SC Controller Wiki
 
 #### Useful links and topics
-* [[Running SC-Controller and Steam (at once)|Running-SC-Controller-and-Steam]]
+* [[Running SC Controller and Steam (at once)|Running-SC-Controller-and-Steam]]
 
 #### Documentation
 
