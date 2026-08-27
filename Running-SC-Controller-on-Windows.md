@@ -1,3 +1,7 @@
+# Below is mostly-original Wiki page from the forked repo, that info only pertains to the scrapped rewrite of SCC in C, see https://github.com/C0rn3j/sc-controller/issues/44, Windows is not supported
+
+---
+
 SC Controller on Windows is work-in-progress, so don't expect to have all (or even most) of the features.
 
 What works:
